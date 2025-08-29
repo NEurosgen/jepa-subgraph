@@ -1,0 +1,3 @@
+loss: mse         
+ema_momentum: 0.996
+normalize_before_loss: false

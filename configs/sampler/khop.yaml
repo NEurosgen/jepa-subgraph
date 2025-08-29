@@ -1,0 +1,5 @@
+name: khop
+k: 2
+use_boundary_hint: true
+target_frac: null   
+seed: 0

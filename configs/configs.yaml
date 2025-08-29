@@ -1,0 +1,19 @@
+defaults:
+  - data: cora
+  - model: gin
+  - jepa: base
+  - sampler: khop
+  - logger: tensorboard
+
+seed: 42
+
+trainer:
+  max_epochs: 100
+  accelerator: auto    
+  devices: 1
+  log_every_n_steps: 10
+  deterministic: true
+
+
+opt:
+  lr: 1e-3

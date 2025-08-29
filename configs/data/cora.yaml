@@ -1,0 +1,7 @@
+name: Cora
+root: data
+
+use_neighbor_loader: false
+neighbor:
+  batch_size: 1024
+  num_neighbors: [10, 10]
